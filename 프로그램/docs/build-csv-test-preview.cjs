@@ -47,10 +47,11 @@ const regionScript=[...frame.matchAll(/<script\b[^>]*>([\s\S]*?)<\/script>/gi)].
 const scripts=[read('shared/csv-import.js'),read('shared/ledger-rounds-model.js'),read('shared/csv-test-model.cjs'),read('shared/service-detail-model.js'),read('shared/sheet-structure-model.js'),read('shared/csv-test-store.js'),boot,'window.ContractWorkspaceHtml='+JSON.stringify(frame)+';',regionScript,read('display-rules.js'),read('shared/files.js'),read('shared/import-workspace.js'),read('shared/grid-cell-sizing.js'),read('shared/sheet-structure.js'),read('shared/sheet-structure-ui.js'),read('shared/service-detail.js'),client,read('shared/csv-test-layout.js')];
 scripts.forEach(s=>new vm.Script(s));
 let html=read('shared/index.html').replace(/<script\b[^>]*>[\s\S]*?<\/script>/gi,'').replace(/<link\b[^>]*>/gi,'');
-html=html.replace('<title>계약청구관리대장</title>','<title>계약청구관리대장 · PC 시험본</title>');
+html=html.replaceAll('계약청구관리대장','가짜자료계약대장테스트');
 const policy=`<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data: blob:; connect-src 'none'; form-action 'none'; base-uri 'none'; object-src 'none'; frame-src 'self' about: blob:">`;
 html=html.replace('<meta charset="utf-8">','<meta charset="utf-8">'+policy).replace('</head>',()=>'<style>'+['styles.css','workbench.css','shared/shared.css','shared/import-workspace.css','shared/csv-test-layout.css','shared/service-detail.css'].map(read).join('\n')+'</style></head>');
 html=html.replace('</body>',()=>'<script id="test-data" type="application/json">'+json+'</script>'+scripts.map(s=>'<script>'+js(s)+'</script>').join('')+'</body>');
 fs.mkdirSync(path.dirname(target),{recursive:true});fs.writeFileSync(target,html,'utf8');
+const sharedTarget=path.join(project,'시험화면/공유용/가짜자료계약대장테스트.html');fs.mkdirSync(path.dirname(sharedTarget),{recursive:true});fs.writeFileSync(sharedTarget,html,'utf8');
 fs.writeFileSync(path.join(root,'docs/CSV_서버저장없는_시험반영_검사.json'),JSON.stringify({contracts:data.records.length,sourceRows:data.rows.length,excludedTotalRows:data.totals,duplicateNumbersPreserved:data.duplicateNumbers,stageReferences:data.stages.length,invoiceRecords:0,serverConnectionBlocked:true,originalNavigationRestored:true,resizeControls:true,topGuideRemoved:true,rawSidebarRemoved:true},null,2));
 console.log(JSON.stringify({created:target,contracts:data.records.length,stages:data.stages.length,bytes:Buffer.byteLength(html)}));

@@ -39,6 +39,7 @@ dialog{resize:both;overflow:auto;min-width:320px;min-height:200px;max-width:96vw
 .sheet-grid-scroll .sheet-rownum{user-select:none;touch-action:none;cursor:default}.sheet-grid-scroll .sheet-rownum.sheet-row-selected{background:#c4dfd0;color:#145735;font-weight:700}
 .sheet-grid-scroll [data-column],.sheet-grid-scroll .sheet-letters th{user-select:none;touch-action:none}.sheet-grid-scroll [data-column].sheet-column-selected{background:#acd4b8!important;color:#124e2e;box-shadow:inset 0 -2px #2b8050}
 .test-fake-badge{display:inline-block;white-space:nowrap;border-radius:4px;padding:5px 8px;background:#e8f5ed;color:#21663e;font-size:11px;font-weight:700}
+.brand>div{min-width:0;overflow-wrap:anywhere;white-space:normal}
 .sheet-context-menu{position:fixed;z-index:250;width:215px;background:white;border:1px solid #bdcde1;border-radius:6px;padding:5px;box-shadow:0 8px 24px #18325230}.sheet-context-menu button{display:block;width:100%;border:0;background:white;color:#274b79;text-align:left;padding:10px;font:inherit;font-size:12px;border-radius:3px;cursor:pointer}.sheet-context-menu button:hover:enabled,.sheet-context-menu button:focus-visible{background:#e9f1ff}.sheet-context-menu button:disabled{opacity:.4;cursor:default}
 .sheet-rownum{position:relative}
 .sheet-row-resize{position:absolute;left:0;right:0;bottom:0;height:7px;cursor:row-resize;touch-action:none;z-index:2;border-bottom:1px solid #a8bdd2}
