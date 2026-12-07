@@ -1,0 +1,15 @@
+시험화면/
+**/.cloud-run/
+**/.share-run/
+**/.demo-run/
+**/.data/
+**/.pack-tmp/
+**/node_modules/
+**/.env
+**/.env.*
+*.csv
+*.hwp
+*.hwpx
+*.xls
+*.xlsx
+*.sqlite*

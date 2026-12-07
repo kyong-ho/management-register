@@ -1,0 +1,38 @@
+{
+  "date": "2026-12-07",
+  "tests": 64,
+  "passed": 64,
+  "failed": 0,
+  "compiledScripts": 18,
+  "rowSelection": {
+    "rowNumberDrag": true,
+    "upAndDown": true,
+    "shiftAnchor": true,
+    "autoScroll": true,
+    "sortAndCopy": true,
+    "cleanupOnReleaseCancelAndBlur": true
+  },
+  "fakeData": {
+    "contracts": 240,
+    "stages": 1800,
+    "companyRows": 720,
+    "independentlyGenerated": true,
+    "originalCsvUsed": false,
+    "matchesGenerator": true
+  },
+  "headerSelection": {
+    "greenTitles": true,
+    "columnLetters": true,
+    "dragAndHide": true,
+    "shiftAnchor": true,
+    "horizontalAutoScroll": true,
+    "plainClickSortPreserved": true
+  },
+  "contractSummary": {
+    "totalContractAmount": true,
+    "ownShareAmount": true,
+    "ownSharePercent": true
+  },
+  "externalConnectionsBlocked": true,
+  "visualBrowserCheck": false
+}
